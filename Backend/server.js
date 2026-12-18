@@ -119,6 +119,9 @@ app.put("/tasks/:id", (req, res) => {
 
         res.json(updatedTask);
 
+            })
+        };
+
         db.prepare(`
             DELETE FROM tasks WHERE id = ?
             `).run(id);
