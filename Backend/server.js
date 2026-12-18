@@ -79,6 +79,8 @@ app.get("/tasks/:id", (req, res) => {
 
         res.json(task);
 });
+    const { id } = req.params;
+    const { title, description, status } = req.body;
     const validStatuses = ['todo', 'doing', 'done'];
 
         if (typeof title !== "string" || title.trim() === "") {
