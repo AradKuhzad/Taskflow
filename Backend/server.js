@@ -81,6 +81,10 @@ app.get("/tasks/:id", (req, res) => {
 });
 
 
+        res.json(updatedTask);
+
+
+});
 
 
 app.listen(3000, () => {
