@@ -36,6 +36,8 @@ app.post("/tasks", (req, res) => {
                 task: task
             })
 });
+                error: "Invalid Status!"
+            });
         };
 
         if (status !== undefined) {
