@@ -203,6 +203,7 @@ taskList.addEventListener("click", async (event) => {
             if (!response.ok) {
                 throw new Error("Failed to load task");
             }
+
             const task = await response.json();
 
             editId = id;
