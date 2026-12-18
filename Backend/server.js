@@ -3,6 +3,7 @@ import express from "express";
 const app = express();
 app.use(express.json());
 
+    const taskStatus = status ?? "todo";
     const taskDescription = description ?? "";
 
     if (typeof title !== "string" || title.trim() === "") {
