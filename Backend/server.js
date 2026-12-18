@@ -36,6 +36,10 @@ app.post("/tasks", (req, res) => {
                 task: task
             })
 });
+        res.json(tasks);
+        
+})
+
 app.get("/tasks/:id", (req, res) => {
     const { id } = req.params;
     const task = db.prepare(`
