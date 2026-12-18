@@ -3,6 +3,7 @@ import express from "express";
 const app = express();
 app.use(express.json());
 
+    const validStatuses = ['todo', 'doing', 'done'];
     const taskStatus = status ?? "todo";
     const taskDescription = description ?? "";
 
