@@ -79,6 +79,10 @@ app.get("/tasks/:id", (req, res) => {
 
         res.json(task);
 });
+        `).get(id);
+
+        if (!task) {
+            return res.status(404).json({
                 error: "Task not found!"
             })
         };
