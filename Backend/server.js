@@ -3,6 +3,8 @@ import express from "express";
 const app = express();
 app.use(express.json());
 
+                VALUES (?, ?, ?)
+                `).run(title.trim(), taskDescription, taskStatus);
 
             const task = db.prepare(`
                     SELECT * FROM tasks WHERE id = ?
