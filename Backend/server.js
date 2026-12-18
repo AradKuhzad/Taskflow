@@ -37,6 +37,7 @@ app.post("/tasks", (req, res) => {
             })
 });
 app.get("/tasks/:id", (req, res) => {
+    const { id } = req.params;
     const task = db.prepare(`
         SELECT * FROM tasks WHERE id = ?
         `).get(id);
