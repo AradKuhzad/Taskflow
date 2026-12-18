@@ -3,6 +3,9 @@ import express from "express";
 const app = express();
 app.use(express.json());
 
+                return res.status(400).json({
+                    error: "Invalid Status!"
+                });
             };
 
             const result = db.prepare(`
