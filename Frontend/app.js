@@ -1,3 +1,11 @@
+
+const taskList = document.getElementById("task-list");
+const empty = document.getElementById("empty");
+const filter = document.getElementById("filter");
+
+const taskForm = document.getElementById("task-form");
+const titleInput = document.getElementById("title");
+const descriptionInput = document.getElementById("description");
 taskList.addEventListener("click", async (event) => {
     const button = event.target.closest("button[data-action]");
 
