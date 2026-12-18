@@ -12,6 +12,10 @@ const descriptionInput = document.getElementById("description");
     try {
         const response = await fetch(url, {
             method: method,
+                "Content-Type": "application/json"
+            },
+            body: JSON.stringify({
+                title: titleInput.value,
                 status: statusInput.value
             })
         });
