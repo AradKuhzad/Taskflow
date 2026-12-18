@@ -1,3 +1,11 @@
+taskList.addEventListener("click", async (event) => {
+    const button = event.target.closest("button[data-action]");
+
+    if (!button || !taskList.contains(button)) {
+        return;
+    }
+
+    const li = button.closest(".task");
     const id = li.dataset.id;
 
     // Delete Task
