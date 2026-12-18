@@ -119,6 +119,8 @@ app.put("/tasks/:id", (req, res) => {
 
         res.json(updatedTask);
 
+            return res.status(404).json({
+                error: "Task not found!"
             })
         };
 
