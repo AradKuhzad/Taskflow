@@ -6,6 +6,13 @@ const filter = document.getElementById("filter");
 const taskForm = document.getElementById("task-form");
 const titleInput = document.getElementById("title");
 const descriptionInput = document.getElementById("description");
+
+    tasks.forEach(task => {
+        const li = document.createElement("li");
+        li.className = "task";
+        li.dataset.id = task.id;
+
+        // Task Body
         const body = document.createElement("div");
         body.className = "task-body";
 
