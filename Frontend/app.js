@@ -1,3 +1,13 @@
+            statusInput.value = task.status;
+
+            submitButton.textContent = "Update task";
+            formError.hidden = true;
+
+            titleInput.focus();
+
+        } catch (error) {
+            console.error(error);
+            alert("Could not load task for editing");
         }
     }
 });
