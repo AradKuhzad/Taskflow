@@ -1,3 +1,10 @@
+    if (button.dataset.action === "edit") {
+        try {
+            const response = await fetch(`/tasks/${id}`);
+
+            if (!response.ok) {
+                throw new Error("Failed to load task");
+            }
             const task = await response.json();
 
             editId = id;
