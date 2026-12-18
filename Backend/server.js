@@ -36,6 +36,15 @@ app.post("/tasks", (req, res) => {
                 task: task
             })
 });
+            return res.status(404).json({
+                error: "Task not found!"
+            })
+        };
+
+        res.json(task);
+});
+
+
 
 
 app.listen(3000, () => {
