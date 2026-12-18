@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Taskflow</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="Frontend/styles.css">
+  <link rel="stylesheet" href="Frontend/Responsive/responsive.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <h1>Taskflow</h1>
+    <p>Add it. Move it along. Finish it.</p>
+  </header>
+
+  <main class="layout">
+
+    <!-- Add task form -->
+    <section class="panel" aria-labelledby="form-title">
+      <h2 id="form-title">Add a task</h2>
+
+      <form id="task-form" novalidate>
+        <div class="field">
+          <label for="title">Title</label>
+          <input type="text" id="title" name="title" placeholder="What needs to be done?" autocomplete="off">
+        </div>
+
+        <div class="field">
+          <label for="description">Description</label>
+          <textarea id="description" name="description" rows="3" placeholder="Optional details"></textarea>
+        </div>
+
+        <div class="field">
+          <label for="status">Status</label>
+          <select id="status" name="status">
+            <option value="todo">To do</option>
+            <option value="doing">Doing</option>
+            <option value="done">Done</option>
+          </select>
+        </div>
+
+        <p id="form-error" class="form-error" role="alert" hidden></p>
+
+        <button type="submit" class="btn btn-primary" id="submit-btn">Add task</button>
+      </form>
+    </section>
+
+    <!-- Task list -->
+    <section class="panel" aria-labelledby="list-title">
+      <div class="list-head">
+        <h2 id="list-title">Your tasks</h2>
+
+        <div class="filter">
+          <label for="filter">Show</label>
+          <select id="filter">
+            <option value="">All</option>
+            <option value="todo">To do</option>
+            <option value="doing">Doing</option>
+            <option value="done">Done</option>
+          </select>
+        </div>
+      </div>
+
+      <ul id="task-list" class="task-list"></ul>
+
+      <p id="empty" class="empty" hidden>No tasks here yet. Add one to get started.</p>
+    </section>
+
+  </main>
+
+  <!--
+    Structure of ONE task, for app.js to build for each item in the list:
+
+    <li class="task" data-id="1">
+      <div class="task-body">
+        <h3 class="task-title">Learn SQL</h3>
+        <p class="task-desc">Start with SELECT</p>
+        <p class="task-date">2026-12-18 09:30:01</p>
+      </div>
+      <div class="task-side">
+        <span class="badge badge-todo">To do</span>      (badge-todo | badge-doing | badge-done)
+        <div class="task-actions">
+          <button class="btn btn-small" data-action="edit">Edit</button>
+          <button class="btn btn-small btn-danger" data-action="delete">Delete</button>
+        </div>
+      </div>
+    </li>
+  -->
+
+  <script src="Frontend/app.js"></script>
+</body>
+</html>
