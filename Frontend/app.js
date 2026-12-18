@@ -68,11 +68,13 @@ function renderTasks(tasks) {
         const desc = document.createElement("p");
         desc.className = "task-desc";
         desc.textContent = task.description;
+
         const date = document.createElement("p");
         date.className = "task-date";
         date.textContent = task.created_at;
 
         body.appendChild(title);
+
         if (task.description) {
             body.appendChild(desc);
         }
@@ -86,12 +88,15 @@ function renderTasks(tasks) {
         const badge = document.createElement("span");
         badge.className = "badge badge-" + task.status;
         badge.textContent = statusLabels[task.status];
+
         const actions = document.createElement("div");
         actions.className = "task-actions";
 
         const editButton = document.createElement("button");
         editButton.className = "btn btn-small";
         editButton.dataset.action = "edit";
+        editButton.textContent = "Edit";
+
         const deleteButton = document.createElement("button");
         deleteButton.className = "btn btn-small btn-danger";
         deleteButton.dataset.action = "delete";
