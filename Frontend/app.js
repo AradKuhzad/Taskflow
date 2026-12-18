@@ -12,6 +12,13 @@ const descriptionInput = document.getElementById("description");
     try {
         const response = await fetch(url, {
             method: method,
+
+    } catch (error) {
+        console.error(error);
+
+        formError.textContent = "Network error. Please try again.";
+        formError.hidden = false;
+    }
 taskList.addEventListener("click", async (event) => {
     const button = event.target.closest("button[data-action]");
 
