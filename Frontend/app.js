@@ -12,6 +12,10 @@ const descriptionInput = document.getElementById("description");
     try {
         const response = await fetch(url, {
             method: method,
+                status: statusInput.value
+            })
+        });
+
 
         resetForm();
         await loadTask();
