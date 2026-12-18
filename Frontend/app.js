@@ -6,6 +6,15 @@ const filter = document.getElementById("filter");
 const taskForm = document.getElementById("task-form");
 const titleInput = document.getElementById("title");
 const descriptionInput = document.getElementById("description");
+taskForm.addEventListener("submit", async (event) => {
+    event.preventDefault();
+
+    formError.hidden = true;
+
+    const isEditing = editId !== null;
+
+    const url = isEditing
+        ? `/tasks/${editId}`
 
     const method = isEditing ? "PUT" : "POST";
 
