@@ -3,6 +3,8 @@ import express from "express";
 const app = express();
 app.use(express.json());
 
+
+            if (!validStatuses.includes(taskStatus) && status !== undefined) {
                 return res.status(400).json({
                     error: "Invalid Status!"
                 });
