@@ -104,6 +104,7 @@ function renderTasks(tasks) {
 
         actions.appendChild(editButton);
         actions.appendChild(deleteButton);
+
         side.appendChild(badge);
         side.appendChild(actions);
 
@@ -112,6 +113,9 @@ function renderTasks(tasks) {
 
         taskList.appendChild(li);
     });
+}
+
+// Add / Update Task
 taskForm.addEventListener("submit", async (event) => {
     event.preventDefault();
 
