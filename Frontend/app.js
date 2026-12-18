@@ -6,6 +6,10 @@ const filter = document.getElementById("filter");
 const taskForm = document.getElementById("task-form");
 const titleInput = document.getElementById("title");
 const descriptionInput = document.getElementById("description");
+        const body = document.createElement("div");
+        body.className = "task-body";
+
+        const title = document.createElement("h3");
         title.className = "task-title";
         title.textContent = task.title;
 
