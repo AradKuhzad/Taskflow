@@ -125,20 +125,26 @@ taskForm.addEventListener("submit", async (event) => {
 
     const url = isEditing
         ? `/tasks/${editId}`
+        : "/tasks";
 
     const method = isEditing ? "PUT" : "POST";
 
     try {
         const response = await fetch(url, {
             method: method,
+            headers: {
                 "Content-Type": "application/json"
             },
             body: JSON.stringify({
                 title: titleInput.value,
+                description: descriptionInput.value,
                 status: statusInput.value
             })
         });
 
+        const data = await response.json();
+
+        if (!response.ok) {
 
         resetForm();
         await loadTask();
