@@ -79,6 +79,8 @@ app.get("/tasks/:id", (req, res) => {
 
         res.json(task);
 });
+        const task = db.prepare(`
+        SELECT * FROM tasks WHERE id = ?
         `).get(id);
 
         if (!task) {
