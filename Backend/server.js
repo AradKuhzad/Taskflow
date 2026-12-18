@@ -119,6 +119,7 @@ app.put("/tasks/:id", (req, res) => {
 
         res.json(updatedTask);
 
+    const { id } = req.params;
 
      const task = db.prepare(`
         SELECT * FROM tasks WHERE id = ?
