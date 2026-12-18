@@ -119,6 +119,9 @@ app.put("/tasks/:id", (req, res) => {
 
         res.json(updatedTask);
 
+            `).run(id);
+
+            res.status(204).end();
 
 });
 
