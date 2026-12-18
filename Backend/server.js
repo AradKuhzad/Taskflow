@@ -36,6 +36,9 @@ app.post("/tasks", (req, res) => {
                 task: task
             })
 });
+
+
+app.get("/tasks", (req, res) => {
     const { status } = req.query;
     const validStatuses = ['todo', 'doing', 'done'];
     let tasks;
