@@ -79,6 +79,8 @@ app.get("/tasks/:id", (req, res) => {
 
         res.json(task);
 });
+            return res.status(400).json({
+                error: "Title is required!"
             });
         };
 
