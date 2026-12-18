@@ -6,6 +6,10 @@ const filter = document.getElementById("filter");
 const taskForm = document.getElementById("task-form");
 const titleInput = document.getElementById("title");
 const descriptionInput = document.getElementById("description");
+    try {
+        const response = await fetch(url);
+
+        console.log("Request URL:", url);
         console.log("Response Status:", response.status);
 
         if (!response.ok) {
