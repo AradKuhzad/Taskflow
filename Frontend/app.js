@@ -145,6 +145,10 @@ taskForm.addEventListener("submit", async (event) => {
         const data = await response.json();
 
         if (!response.ok) {
+            formError.textContent = data.error || "Something went wrong";
+            formError.hidden = false;
+            return;
+        }
 
         resetForm();
         await loadTask();
