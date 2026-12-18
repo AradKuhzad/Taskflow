@@ -36,6 +36,8 @@ app.post("/tasks", (req, res) => {
                 task: task
             })
 });
+        SELECT * FROM tasks WHERE id = ?
+        `).get(id);
 
         if (!task) {
             return res.status(404).json({
