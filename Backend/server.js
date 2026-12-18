@@ -79,6 +79,9 @@ app.get("/tasks/:id", (req, res) => {
 
         res.json(task);
 });
+    const validStatuses = ['todo', 'doing', 'done'];
+
+        if (typeof title !== "string" || title.trim() === "") {
             return res.status(400).json({
                 error: "Title is required!"
             });
