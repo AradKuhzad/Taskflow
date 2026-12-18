@@ -1,3 +1,14 @@
+            }
+
+            await loadTask();
+
+        } catch (error) {
+            console.error(error);
+            alert("Could not delete task");
+        }
+    }
+
+    // Edit Task
     if (button.dataset.action === "edit") {
         try {
             const response = await fetch(`/tasks/${id}`);
