@@ -119,6 +119,10 @@ app.put("/tasks/:id", (req, res) => {
 
         res.json(updatedTask);
 
+        SELECT * FROM tasks WHERE id = ?
+        `).get(id);
+
+        if (!task) {
             return res.status(404).json({
                 error: "Task not found!"
             })
