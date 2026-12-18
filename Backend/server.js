@@ -36,6 +36,7 @@ app.post("/tasks", (req, res) => {
                 task: task
             })
 });
+    const validStatuses = ['todo', 'doing', 'done'];
     let tasks;
         
          if (!validStatuses.includes(status) && status !== undefined) {
