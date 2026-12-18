@@ -6,6 +6,12 @@ const filter = document.getElementById("filter");
 const taskForm = document.getElementById("task-form");
 const titleInput = document.getElementById("title");
 const descriptionInput = document.getElementById("description");
+
+    const method = isEditing ? "PUT" : "POST";
+
+    try {
+        const response = await fetch(url, {
+            method: method,
 taskList.addEventListener("click", async (event) => {
     const button = event.target.closest("button[data-action]");
 
