@@ -38,7 +38,7 @@ The project is built **API first, UI second**: the database table and the REST A
  
 ### 1. Requirements
  
-- [Node.js](https://nodejs.org) **22.13 or newer** (needed for the built-in `node:sqlite` module)
+- [Node.js](https://nodejs.org) **24.13.1 or newer** (needed for the built-in `node:sqlite` module)
 - Git
  
 Check your version:
