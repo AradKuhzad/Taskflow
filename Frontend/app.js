@@ -6,6 +6,10 @@ const filter = document.getElementById("filter");
 const taskForm = document.getElementById("task-form");
 const titleInput = document.getElementById("title");
 const descriptionInput = document.getElementById("description");
+function renderTasks(tasks) {
+    taskList.textContent = "";
+
+    empty.hidden = tasks.length !== 0;
 
     tasks.forEach(task => {
         const li = document.createElement("li");
