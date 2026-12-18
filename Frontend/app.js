@@ -13,12 +13,18 @@ const descriptionInput = document.getElementById("description");
         const response = await fetch(url, {
             method: method,
 
+        resetForm();
+        await loadTask();
+
     } catch (error) {
         console.error(error);
 
         formError.textContent = "Network error. Please try again.";
         formError.hidden = false;
     }
+});
+
+// Delete / Edit Tasks
 taskList.addEventListener("click", async (event) => {
     const button = event.target.closest("button[data-action]");
 
