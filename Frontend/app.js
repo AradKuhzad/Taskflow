@@ -6,6 +6,10 @@ const filter = document.getElementById("filter");
 const taskForm = document.getElementById("task-form");
 const titleInput = document.getElementById("title");
 const descriptionInput = document.getElementById("description");
+const submitButton = document.getElementById("submit-btn");
+
+let editId = null;
+
 const statusLabels = {
     todo: "To do",
     doing: "Doing",
