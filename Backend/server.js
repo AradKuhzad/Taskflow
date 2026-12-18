@@ -3,6 +3,9 @@ import express from "express";
 const app = express();
 app.use(express.json());
 
+
+    if (typeof title !== "string" || title.trim() === "") {
+            return res.status(400).json({
                 error: "Title is required!"
             });
         };
