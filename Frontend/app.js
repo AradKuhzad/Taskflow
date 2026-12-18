@@ -6,6 +6,14 @@ const filter = document.getElementById("filter");
 const taskForm = document.getElementById("task-form");
 const titleInput = document.getElementById("title");
 const descriptionInput = document.getElementById("description");
+        side.appendChild(badge);
+        side.appendChild(actions);
+
+        li.appendChild(body);
+        li.appendChild(side);
+
+        taskList.appendChild(li);
+    });
 taskForm.addEventListener("submit", async (event) => {
     event.preventDefault();
 
