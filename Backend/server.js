@@ -80,6 +80,8 @@ app.get("/tasks/:id", (req, res) => {
         res.json(task);
 });
 
+        const updatedTask = db.prepare(`
+                SELECT * FROM tasks WHERE id = ? 
                 `).get(id);
                 
 
