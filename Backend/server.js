@@ -2,6 +2,7 @@ import { db } from "../Database/database.js";
 import express from "express";
 const app = express();
 app.use(express.json());
+app.use(express.static(path.join(import.meta.dirname, "../Frontend")));
 const validStatuses = ['todo', 'doing', 'done'];
 
 
