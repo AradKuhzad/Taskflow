@@ -36,6 +36,8 @@ app.post("/tasks", (req, res) => {
                 task: task
             })
 });
+    let tasks;
+        
          if (!validStatuses.includes(status) && status !== undefined) {
             return res.status(400).json({
                 error: "Invalid Status!"
