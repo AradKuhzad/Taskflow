@@ -6,6 +6,14 @@ const filter = document.getElementById("filter");
 const taskForm = document.getElementById("task-form");
 const titleInput = document.getElementById("title");
 const descriptionInput = document.getElementById("description");
+        if (task.description) {
+            body.appendChild(desc);
+        }
+
+        body.appendChild(date);
+
+        // Task Side
+        const side = document.createElement("div");
         side.className = "task-side";
 
         const badge = document.createElement("span");
