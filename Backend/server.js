@@ -1,5 +1,7 @@
 import { db } from "../Database/database.js";
 import express from "express";
+import path from "node:path";
+
 const app = express();
 app.use(express.json());
 app.use(express.static(path.join(import.meta.dirname, "../Frontend")));
