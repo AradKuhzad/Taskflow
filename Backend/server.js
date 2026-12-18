@@ -3,6 +3,8 @@ import express from "express";
 const app = express();
 app.use(express.json());
 
+
+app.post("/tasks", (req, res) => {
     const { title, description, status } = req.body;
     const validStatuses = ['todo', 'doing', 'done'];
     const taskStatus = status ?? "todo";
