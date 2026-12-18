@@ -6,6 +6,8 @@ const filter = document.getElementById("filter");
 const taskForm = document.getElementById("task-form");
 const titleInput = document.getElementById("title");
 const descriptionInput = document.getElementById("description");
+const statusInput = document.getElementById("status");
+const formError = document.getElementById("form-error");
 const submitButton = document.getElementById("submit-btn");
 
 let editId = null;
