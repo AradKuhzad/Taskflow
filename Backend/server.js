@@ -3,6 +3,9 @@ import express from "express";
 const app = express();
 app.use(express.json());
 
+            };
+
+            const result = db.prepare(`
                 INSERT INTO tasks (title, description, status)
                 VALUES (?, ?, ?)
                 `).run(title.trim(), taskDescription, taskStatus);
