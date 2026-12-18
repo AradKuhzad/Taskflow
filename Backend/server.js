@@ -7,7 +7,6 @@ const validStatuses = ['todo', 'doing', 'done'];
 
 app.post("/tasks", (req, res) => {
     const { title, description, status } = req.body;
-    const validStatuses = ['todo', 'doing', 'done'];
     const taskStatus = status ?? "todo";
     const taskDescription = description ?? "";
 
@@ -41,7 +40,6 @@ app.post("/tasks", (req, res) => {
 
 app.get("/tasks", (req, res) => {
     const { status } = req.query;
-    const validStatuses = ['todo', 'doing', 'done'];
     let tasks;
         
          if (!validStatuses.includes(status) && status !== undefined) {
@@ -85,7 +83,6 @@ app.get("/tasks/:id", (req, res) => {
 app.put("/tasks/:id", (req, res) => {
     const { id } = req.params;
     const { title, description, status } = req.body;
-    const validStatuses = ['todo', 'doing', 'done'];
 
         if (typeof title !== "string" || title.trim() === "") {
             return res.status(400).json({
