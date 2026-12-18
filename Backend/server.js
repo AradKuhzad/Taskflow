@@ -36,6 +36,9 @@ app.post("/tasks", (req, res) => {
                 task: task
             })
 });
+            `).all(status);
+        }
+
         if (status === undefined) {
             tasks = db.prepare(`
                 SELECT * FROM tasks
