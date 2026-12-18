@@ -3,7 +3,7 @@
 > Add it. Edit it. Finish it. Forget about it. 🧠✨
 > A full-stack task manager built with **Express** and **SQLite**, with zero extra dependencies.
  
-![Node](https://img.shields.io/badge/Node.js-22.13%2B-339933?logo=node.js&logoColor=white)
+![Node](https://img.shields.io/badge/Node.js-24.13%2B-339933?logo=node.js&logoColor=white)
 ![Express](https://img.shields.io/badge/Express-API-000000?logo=express&logoColor=white)
 ![SQLite](https://img.shields.io/badge/SQLite-node%3Asqlite-003B57?logo=sqlite&logoColor=white)
 ![Frontend](https://img.shields.io/badge/Frontend-HTML%20%7C%20CSS%20%7C%20JS-E34F26?logo=html5&logoColor=white)
