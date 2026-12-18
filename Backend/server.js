@@ -4,8 +4,16 @@ import path from "node:path";
 
 const app = express();
 app.use(express.json());
-app.use(express.static(path.join(import.meta.dirname, "../Frontend")));
 const validStatuses = ['todo', 'doing', 'done'];
+
+// Serve Frontend files
+app.use("/Frontend", express.static(
+    path.join(import.meta.dirname, "../Frontend")
+));
+
+// Serve index.html
+app.get("/", (req, res) => {
+    res.sendFile(
         path.join(import.meta.dirname, "../index.html")
     );
 });
