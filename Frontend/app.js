@@ -183,6 +183,8 @@ taskList.addEventListener("click", async (event) => {
                 throw new Error("Failed to delete task");
             }
 
+            if (editId === id) {
+                resetForm();
             }
 
             await loadTask();
