@@ -4,6 +4,9 @@ const app = express();
 app.use(express.json());
 
 
+            const task = db.prepare(`
+                    SELECT * FROM tasks WHERE id = ?
+                    `).get(result.lastInsertRowid);
 
             res.status(201).json({
                 message: "Created.",
