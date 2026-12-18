@@ -2,6 +2,7 @@ import { db } from "../Database/database.js";
 import express from "express";
 const app = express();
 app.use(express.json());
+const validStatuses = ['todo', 'doing', 'done'];
 
 
 app.post("/tasks", (req, res) => {
