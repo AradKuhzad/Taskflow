@@ -6,6 +6,11 @@ const filter = document.getElementById("filter");
 const taskForm = document.getElementById("task-form");
 const titleInput = document.getElementById("title");
 const descriptionInput = document.getElementById("description");
+        const date = document.createElement("p");
+        date.className = "task-date";
+        date.textContent = task.created_at;
+
+        body.appendChild(title);
         if (task.description) {
             body.appendChild(desc);
         }
