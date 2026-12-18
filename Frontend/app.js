@@ -1,3 +1,16 @@
+    const id = li.dataset.id;
+
+    // Delete Task
+    if (button.dataset.action === "delete") {
+        try {
+            const response = await fetch(`/tasks/${id}`, {
+                method: "DELETE"
+            });
+
+            if (!response.ok) {
+                throw new Error("Failed to delete task");
+            }
+
             }
 
             await loadTask();
