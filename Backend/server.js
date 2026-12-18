@@ -79,6 +79,10 @@ app.get("/tasks/:id", (req, res) => {
 
         res.json(task);
 });
+            });
+        };
+
+        db.prepare(`
             UPDATE tasks SET title = ?, description = ?, status = ? WHERE id = ?
             `).run(title.trim(), description ?? task.description, status ?? task.status, id);
 
