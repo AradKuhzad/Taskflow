@@ -6,6 +6,12 @@ const filter = document.getElementById("filter");
 const taskForm = document.getElementById("task-form");
 const titleInput = document.getElementById("title");
 const descriptionInput = document.getElementById("description");
+        const actions = document.createElement("div");
+        actions.className = "task-actions";
+
+        const editButton = document.createElement("button");
+        editButton.className = "btn btn-small";
+        editButton.dataset.action = "edit";
         const deleteButton = document.createElement("button");
         deleteButton.className = "btn btn-small btn-danger";
         deleteButton.dataset.action = "delete";
