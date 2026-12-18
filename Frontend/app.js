@@ -6,6 +6,16 @@ const filter = document.getElementById("filter");
 const taskForm = document.getElementById("task-form");
 const titleInput = document.getElementById("title");
 const descriptionInput = document.getElementById("description");
+        const tasks = await response.json();
+
+        renderTasks(tasks);
+
+    } catch (error) {
+        console.error("Load Tasks Error:", error);
+    }
+}
+
+// Render Tasks
 function renderTasks(tasks) {
     taskList.textContent = "";
 
