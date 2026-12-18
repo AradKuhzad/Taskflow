@@ -1,4 +1,4 @@
-# ✅ Task Management: a tiny task manager with a real REST API
+# ✅ Taskflow: a tiny task manager with a real REST API
  
 > Add it. Edit it. Finish it. Forget about it. 🧠✨
 > A full-stack task manager built with **Express** and **SQLite**, with zero extra dependencies.
