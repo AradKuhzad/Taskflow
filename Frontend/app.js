@@ -1,3 +1,9 @@
+            const task = await response.json();
+
+            editId = id;
+
+            titleInput.value = task.title;
+            descriptionInput.value = task.description || "";
             statusInput.value = task.status;
 
             submitButton.textContent = "Update task";
