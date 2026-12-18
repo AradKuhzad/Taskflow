@@ -6,6 +6,12 @@ const filter = document.getElementById("filter");
 const taskForm = document.getElementById("task-form");
 const titleInput = document.getElementById("title");
 const descriptionInput = document.getElementById("description");
+const statusLabels = {
+    todo: "To do",
+    doing: "Doing",
+    done: "Done"
+};
+
 async function loadTask() {
     let url;
 
