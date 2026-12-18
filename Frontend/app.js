@@ -6,6 +6,11 @@ const filter = document.getElementById("filter");
 const taskForm = document.getElementById("task-form");
 const titleInput = document.getElementById("title");
 const descriptionInput = document.getElementById("description");
+        url = "/tasks";
+    } else {
+        url = "/tasks?status=" + filter.value;
+    }
+
     try {
         const response = await fetch(url);
 
