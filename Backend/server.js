@@ -79,6 +79,9 @@ app.get("/tasks/:id", (req, res) => {
 
         res.json(task);
 });
+
+
+app.put("/tasks/:id", (req, res) => {
     const { id } = req.params;
     const { title, description, status } = req.body;
     const validStatuses = ['todo', 'doing', 'done'];
