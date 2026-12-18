@@ -119,6 +119,10 @@ app.put("/tasks/:id", (req, res) => {
 
         res.json(updatedTask);
 
+});
+
+
+app.delete("/tasks/:id", (req, res) => {
     const { id } = req.params;
 
      const task = db.prepare(`
