@@ -79,6 +79,10 @@ app.get("/tasks/:id", (req, res) => {
 
         res.json(task);
 });
+                error: "Task not found!"
+            })
+        };
+        
          if (!validStatuses.includes(status) && status !== undefined) {
             return res.status(400).json({
                 error: "Invalid Status!"
